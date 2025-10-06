@@ -28,7 +28,7 @@ public class FortuneTellerFrame extends JFrame {
         fortunes.add("It will be sunny outside tommorow");
         fortunes.add("You will win a million dollars");
         fortunes.add("Your cat will fly away tommorow");
-        fortunes.add("An elephant will appear in your");
+        fortunes.add("An elephant will appear in your kitchen");
         fortunes.add("You will order pizza and get a balloon instead");
         fortunes.add("A dog will follow you and then give you a present");
         fortunes.add("You will find a smore laying on your car");
