@@ -2,7 +2,7 @@ import javax.swing.*;
 import java.util.ArrayList;
 import java.awt.*;
 import java.util.Random;
-
+//DarnellBaldwin
 public class FortuneTellerFrame extends JFrame {
     public FortuneTellerFrame() {
         ImageIcon fortuneTellerIcon = new ImageIcon("Fortune.jpg");
@@ -45,10 +45,13 @@ public class FortuneTellerFrame extends JFrame {
         fortuneBottomPanel.add(quitButton);
 
             Dimension dimensionFrame = Toolkit.getDefaultToolkit().getScreenSize();
-            setLocationRelativeTo(null);
-            setVisible(true);
-            setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
-            setSize(500,400);
+            int width = (int)(dimensionFrame.width * .75);
+            int height = (int)(dimensionFrame.height * .75);
+                setLocationRelativeTo(null);
+                setVisible(true);
+                setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
+                setSize(width, height);
+
 
             final int[] lastFortune = {-1};
                 readFortuneButton.addActionListener(e -> {
