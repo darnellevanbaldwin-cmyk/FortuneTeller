@@ -5,7 +5,7 @@ import java.util.Random;
 //DarnellBaldwin
 public class FortuneTellerFrame extends JFrame {
     public FortuneTellerFrame() {
-        ImageIcon fortuneTellerIcon = new ImageIcon("Fortune.jpg");
+        ImageIcon fortuneTellerIcon = new ImageIcon("src/Fortune.jpg");
         JLabel fortuneTellerLabel = new JLabel("Fortune Teller", fortuneTellerIcon, JLabel.CENTER);
         ArrayList<String> fortunes = new ArrayList<>();
         JPanel fortuneBottomPanel = new JPanel();
